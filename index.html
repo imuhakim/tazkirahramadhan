@@ -1,0 +1,1267 @@
+<!doctype html>
+<html lang="ms">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1" />
+  <title>Tazkirah Ramadan — Refleksi Harian</title>
+  <meta name="description" content="Tazkirah Ramadan: 30 hari refleksi, inspirasi, dan amalan rohani harian untuk Muslim." />
+  <meta name="color-scheme" content="light only" />
+
+  <!-- Elegant readable fonts for adults -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;0,800;1,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      /* Nude / Earth Tone Palette */
+      --bg: #F9F8F6;
+      --bg2: #EFECE6;
+
+      --card: #FFFFFF;
+      --ink: #3E362E;     /* Soft dark brown instead of harsh black */
+      --muted: #8C7A6B;   /* Muted taupe */
+
+      --brand: #C2A88D;   /* Nude / Camel */
+      --brand2: #9A7B5C;  /* Darker Nude / Muted Brown */
+      --accent: #B08D6A;  /* Accent nude */
+      
+      --mint: #7A8B7A;    /* Muted sage green for success/done */
+      --sky: #8090A0;     /* Muted slate blue */
+
+      --softShadow: 0 15px 45px rgba(62, 54, 46, 0.08);
+      --softShadow2: 0 8px 25px rgba(62, 54, 46, 0.06);
+      --radius: 18px;     /* Slightly sharper, more mature corners */
+    }
+
+    *{ box-sizing:border-box; -webkit-tap-highlight-color: transparent; }
+    html,body{ height:100%; }
+    body{
+      margin:0;
+      color:var(--ink);
+      font-family: "Inter", system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial;
+      background:
+        radial-gradient(1200px 700px at 12% 10%, rgba(194, 168, 141, 0.15), transparent 60%),
+        radial-gradient(900px 600px at 85% 12%, rgba(154, 123, 92, 0.1), transparent 55%),
+        linear-gradient(180deg, var(--bg), var(--bg2));
+      background-attachment: fixed;
+    }
+
+    .container{
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 30px 16px 50px;
+    }
+
+    .hero{
+      background: linear-gradient(135deg, var(--brand), var(--brand2));
+      border-radius: var(--radius);
+      padding: 30px 24px;
+      box-shadow: var(--softShadow);
+      position: relative;
+      overflow:hidden;
+    }
+    
+    /* Elegant subtle texture overlay */
+    .hero::before{
+      content:"";
+      position:absolute; inset: 0;
+      background-image: radial-gradient(rgba(255,255,255,0.1) 1px, transparent 1px);
+      background-size: 20px 20px;
+      opacity: 0.5;
+      pointer-events:none;
+    }
+
+    .topRow{
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap: 16px;
+      position: relative;
+      z-index: 1;
+    }
+    .titleBlock{ min-width:0; }
+
+    .kicker{
+      font-family: "Inter", sans-serif;
+      letter-spacing: .25em;
+      text-transform: uppercase;
+      font-weight: 600;
+      font-size: 11px;
+      color: rgba(255,255,255,.85);
+      margin-bottom: 6px;
+    }
+    .mainTitle{
+      margin: 0 0 8px;
+      font-family:"Playfair Display", serif;
+      font-size: clamp(28px, 4.5vw, 46px);
+      line-height: 1.1;
+      color: #fff;
+      font-weight: 800;
+      text-shadow: 0 2px 8px rgba(0,0,0,.1);
+    }
+    .subTitle{
+      margin:0;
+      color: rgba(255,255,255,.9);
+      font-weight: 400;
+      font-size: 15px;
+      letter-spacing: 0.02em;
+    }
+
+    .logoWrap{
+      flex: 0 0 auto;
+      width: 80px;
+      height: 80px;
+      border-radius: 50%;
+      background: rgba(255,255,255,.1);
+      border: 1px solid rgba(255,255,255,.2);
+      box-shadow: 0 10px 30px rgba(0,0,0,.1);
+      display: grid;
+      place-items: center;
+      position: relative;
+      overflow: hidden;
+      padding: 4px;
+    }
+    .logoImg{
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: 50%;
+      display:block;
+      background: #fff;
+    }
+
+    .searchWrap{
+      margin-top: 24px;
+      background: rgba(255,255,255,.95);
+      border-radius: 14px;
+      padding: 10px 14px;
+      display:flex;
+      align-items:center;
+      gap: 12px;
+      box-shadow: var(--softShadow2);
+      position: relative;
+      z-index: 1;
+    }
+    .searchIcon{
+      width: 34px; height: 34px;
+      border-radius: 10px;
+      display:grid; place-items:center;
+      background: rgba(194, 168, 141, 0.15);
+      color: var(--brand2);
+      font-size: 16px;
+      flex: 0 0 auto;
+    }
+    .searchInput{
+      width: 100%;
+      border: none;
+      outline: none;
+      background: transparent;
+      font-size: 15px;
+      font-family: "Inter", sans-serif;
+      font-weight: 500;
+      color: var(--ink);
+      min-width: 0;
+    }
+    .searchInput::placeholder { color: var(--muted); font-weight: 400; }
+    
+    .chipBtn{
+      border:none;
+      cursor:pointer;
+      padding: 8px 14px;
+      border-radius: 10px;
+      font-weight: 600;
+      font-size: 13px;
+      background: rgba(194, 168, 141, 0.2);
+      color: var(--ink);
+      white-space: nowrap;
+      flex: 0 0 auto;
+      transition: background 0.2s;
+    }
+    .chipBtn:hover { background: rgba(194, 168, 141, 0.3); }
+
+    /* GRID 5 kolum sentiasa */
+    .grid{
+      margin-top: 20px;
+      display:grid;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      gap: 14px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .dayCard{
+      background: rgba(255,255,255,.25);
+      border: 1px solid rgba(255,255,255,.4);
+      border-radius: 14px;
+      padding: 14px 10px;
+      text-align:center;
+      cursor:pointer;
+      transition: all .2s ease;
+      user-select:none;
+      box-shadow: 0 4px 15px rgba(0,0,0,.05);
+      position: relative;
+      overflow:hidden;
+      min-height: 90px;
+      display:flex;
+      flex-direction:column;
+      align-items:center;
+      justify-content:center;
+      backdrop-filter: blur(4px);
+    }
+    .dayCard:hover{
+      transform: translateY(-3px);
+      box-shadow: 0 8px 25px rgba(0,0,0,.1);
+      background: rgba(255,255,255,.35);
+    }
+
+    .dayLabel{
+      font-family: "Inter", sans-serif;
+      font-weight: 600;
+      letter-spacing: .08em;
+      font-size: 10px;
+      color: rgba(255,255,255,.8);
+      text-transform: uppercase;
+      margin-bottom: 4px;
+    }
+    .dayNum{
+      font-family: "Playfair Display", serif;
+      font-weight: 700;
+      font-size: 32px;
+      line-height: 1;
+      color: #fff;
+    }
+
+    .badgeDone{
+      position:absolute;
+      top: 8px; right: 8px;
+      width: 22px; height: 22px;
+      border-radius: 50%;
+      display:grid; place-items:center;
+      font-size: 10px;
+      font-weight: 700;
+      background: var(--mint);
+      color: #fff;
+      box-shadow: 0 4px 10px rgba(122, 139, 122, 0.3);
+      transform: scale(0);
+      transition: transform .2s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    }
+    .dayCard.done .badgeDone{ transform: scale(1); }
+    .dayCard.done { border-color: rgba(255,255,255,.6); }
+
+    .footerHint{
+      margin-top: 20px;
+      color: rgba(255,255,255,.9);
+      font-weight: 500;
+      font-size: 12px;
+      display:flex;
+      gap:8px;
+      flex-wrap:wrap;
+      align-items:center;
+      position: relative;
+      z-index: 1;
+    }
+    .miniPill{
+      padding: 6px 12px;
+      border-radius: 20px;
+      background: rgba(255,255,255,.15);
+      border: 1px solid rgba(255,255,255,.2);
+      letter-spacing: 0.02em;
+    }
+
+    /* MODAL: Adult Theme */
+    .modalOverlay{
+      position: fixed;
+      inset: 0;
+      background: rgba(62, 54, 46, 0.6);
+      backdrop-filter: blur(4px);
+      display:none;
+      padding: 20px;
+      z-index: 9999;
+      overflow: auto;
+      -webkit-overflow-scrolling: touch;
+      align-items: flex-start;
+      justify-content:center;
+    }
+    .modalOverlay.open{ display:flex; }
+
+    .modal{
+      width: min(880px, 100%);
+      border-radius: 20px;
+      background: var(--bg);
+      box-shadow: 0 25px 80px rgba(0,0,0,.2);
+      border: 1px solid rgba(255,255,255,.5);
+      overflow:hidden;
+      max-height: calc(100dvh - 40px);
+      display:flex;
+      flex-direction: column;
+    }
+
+    .modalHeader{
+      padding: 24px 24px 20px;
+      background: #fff;
+      border-bottom: 1px solid rgba(194, 168, 141, 0.2);
+      display:flex;
+      align-items:flex-start;
+      justify-content:space-between;
+      gap: 16px;
+      flex: 0 0 auto;
+    }
+    .modalTitle{
+      margin:0;
+      font-family:"Playfair Display", serif;
+      font-weight: 700;
+      font-size: 24px;
+      color: var(--ink);
+      line-height: 1.2;
+    }
+    .modalSub{
+      margin: 6px 0 0;
+      color: var(--muted);
+      font-weight: 400;
+      font-size: 13px;
+      letter-spacing: 0.02em;
+    }
+    .closeBtn{
+      border:none;
+      cursor:pointer;
+      width: 40px;
+      height: 40px;
+      border-radius: 12px;
+      background: var(--bg2);
+      color: var(--ink);
+      font-size: 18px;
+      display: grid;
+      place-items: center;
+      flex: 0 0 auto;
+      transition: background 0.2s;
+    }
+    .closeBtn:hover { background: rgba(194, 168, 141, 0.3); }
+
+    .modalBody{
+      padding: 20px 24px 24px;
+      display:grid;
+      grid-template-columns: 1.3fr 0.7fr;
+      gap: 20px;
+      overflow: auto;
+      -webkit-overflow-scrolling: touch;
+      overscroll-behavior: contain;
+      flex: 1 1 auto;
+      min-height: 0;
+      background: var(--bg);
+    }
+
+    .paper{
+      border-radius: 16px;
+      background: #fff;
+      border: 1px solid rgba(194, 168, 141, 0.2);
+      box-shadow: 0 4px 20px rgba(62, 54, 46, 0.04);
+      padding: 24px;
+    }
+    .paper h4{
+      margin:0 0 16px;
+      font-family:"Playfair Display", serif;
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--brand2);
+      border-bottom: 1px solid rgba(194, 168, 141, 0.2);
+      padding-bottom: 10px;
+    }
+
+    .tazkirahText{
+      color: var(--ink);
+      font-weight: 400;
+      line-height: 1.8;
+      font-size: 15px;
+      white-space: pre-wrap;
+    }
+    .tazkirahText strong, .tazkirahText b {
+      font-weight: 600;
+      color: var(--brand2);
+    }
+    .tazkirahText .secTitle{ display:block; margin-top: 16px; font-weight: 700; font-family:"Playfair Display", serif;}
+    .tazkirahText .arab{ font-weight: 600; font-size: 18px; direction: rtl; unicode-bidi: plaintext; font-family: "Inter", system-ui; color: var(--ink); margin: 8px 0;}
+
+    .sideCard{
+      display:flex;
+      flex-direction:column;
+      gap: 16px;
+      height: fit-content;
+    }
+
+    .task{
+      background: #fff;
+      border: 1px solid rgba(194, 168, 141, 0.2);
+      border-radius: 14px;
+      padding: 16px;
+      box-shadow: 0 4px 15px rgba(62, 54, 46, 0.03);
+    }
+    .task b{ 
+      font-family:"Playfair Display", serif; 
+      font-weight: 700; 
+      font-size: 15px;
+      color: var(--brand2);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .task p{ margin:8px 0 0; color: var(--ink); font-weight: 400; line-height:1.6; font-size: 14px; }
+
+    .btnRow{
+      display:flex;
+      gap:12px;
+      flex-wrap:wrap;
+      margin-top: 4px;
+    }
+    .btn{
+      border:none;
+      cursor:pointer;
+      padding: 12px 18px;
+      border-radius: 12px;
+      font-family: "Inter", sans-serif;
+      font-weight: 600;
+      font-size: 14px;
+      display:inline-flex;
+      align-items:center;
+      justify-content: center;
+      gap: 8px;
+      transition: all 0.2s;
+      flex: 1;
+    }
+    .btnPrimary{
+      color:white;
+      background: var(--brand2);
+      box-shadow: 0 4px 15px rgba(154, 123, 92, 0.3);
+    }
+    .btnPrimary:hover{ background: #876a4d; transform: translateY(-1px); }
+    
+    .btnGhost{
+      background: #fff;
+      border: 1px solid var(--brand);
+      color: var(--brand2);
+    }
+    .btnGhost:hover{ background: var(--bg2); }
+
+    .toast{
+      position: fixed;
+      left: 50%;
+      bottom: 30px;
+      transform: translateX(-50%) translateY(10px);
+      background: var(--ink);
+      color:#fff;
+      padding: 12px 20px;
+      border-radius: 12px;
+      font-weight: 500;
+      font-size: 14px;
+      box-shadow: 0 10px 30px rgba(0,0,0,.15);
+      z-index: 10000;
+      opacity:0;
+      pointer-events:none;
+      transition: opacity .3s ease, transform .3s ease;
+    }
+    .toast.show{
+      opacity:1;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    @media (max-width: 640px){
+      .container{ padding: 20px 14px 40px; }
+      .hero{ padding: 24px 16px; }
+      .mainTitle{ font-size: 26px; }
+      .subTitle{ font-size: 13px; }
+      .logoWrap{ width: 60px; height: 60px; }
+
+      .searchWrap{ margin-top: 16px; padding: 8px 12px; border-radius: 12px; }
+      .searchInput{ font-size: 14px; }
+      .chipBtn{ font-size: 12px; padding: 8px 12px; }
+
+      .grid{ gap: 10px; }
+      .dayCard{ min-height: 75px; padding: 10px 6px; border-radius: 12px; }
+      .dayNum{ font-size: 26px; }
+
+      .modal{ max-height: calc(100dvh - 20px); }
+      .modalHeader{ padding: 20px 16px 16px; }
+      .modalTitle{ font-size: 20px; }
+      .modalBody{
+        grid-template-columns: 1fr;
+        padding: 16px;
+        gap: 16px;
+      }
+      .paper{ padding: 18px; }
+      .tazkirahText{ font-size: 14px; }
+      .btnRow{ flex-direction: row; }
+    }
+
+    @media (max-width: 380px){
+      .grid{ gap: 8px; }
+      .dayCard{ min-height: 65px; }
+      .dayNum{ font-size: 22px; }
+      .btnRow{ flex-direction: column; }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+    <section class="hero">
+      <div class="topRow">
+        <div class="titleBlock">
+          <div class="kicker">Tazkirah Harian</div>
+          <h1 class="mainTitle">Masjid As Siddiq Bandar Seri Iskandar</h1>
+          <p class="subTitle">Ramadan 1446H • Refleksi & Amal</p>
+        </div>
+
+        <div class="logoWrap" title="Masjid As-Siddiq, Bandar Seri Iskandar">
+          <!-- Boleh letakkan URL gambar sebenar -->
+          <img
+            src="logomasjid.jpeg"
+            alt="Logo Masjid"
+            class="logoImg"
+            onerror="this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDAgMTAwIj48Y2lyY2xlIGN4PSI1MCIgY3k9IjUwIiByPSI1MCIgZmlsbD0iI0MyQTg4RCIvPjx0ZXh0IHg9IjUwIiB5PSI1NSIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMzUiIGZpbGw9IiNmZmYiIHRleHQtYW5jaG9yPSJtaWRkbGUiPk08L3RleHQ+PC9zdmc+'"
+            loading="lazy"
+          />
+        </div>
+      </div>
+
+      <div class="searchWrap">
+        <div class="searchIcon">✦</div>
+        <input id="searchInput" class="searchInput" type="text" placeholder="Cari refleksi harian..." />
+        <button id="resetBtn" class="chipBtn" type="button" title="Reset tanda siap">Reset ↻</button>
+      </div>
+
+      <div id="grid" class="grid" aria-label="Senarai Hari Tazkirah"></div>
+
+      <div class="footerHint">
+        <span class="miniPill">Sila klik hari untuk membuka bacaan</span>
+        <span class="miniPill">Tanda ✅ setelah selesai</span>
+      </div>
+    </section>
+  </div>
+
+  <!-- Modal -->
+  <div id="modalOverlay" class="modalOverlay" role="dialog" aria-modal="true" aria-label="Tazkirah">
+    <div class="modal">
+      <div class="modalHeader">
+        <div>
+          <h3 id="modalTitle" class="modalTitle">Hari 1: ...</h3>
+          <p id="modalSub" class="modalSub">Refleksi harian untuk hati dan amal</p>
+        </div>
+        <button id="closeBtn" class="closeBtn" aria-label="Tutup">✕</button>
+      </div>
+
+      <div class="modalBody">
+        <div class="paper">
+          <h4>Nota Rohani</h4>
+          <div id="tazkirahText" class="tazkirahText"></div>
+        </div>
+
+        <div class="sideCard">
+          <div class="task">
+            <b>🎯 Tindakan Harian</b>
+            <p id="missionText">—</p>
+          </div>
+
+          <div class="task">
+            <b>💭 Refleksi Kendiri</b>
+            <p id="questionText">—</p>
+          </div>
+
+          <div class="btnRow">
+            <button id="markDoneBtn" class="btn btnPrimary" type="button">Selesai Dibaca</button>
+            <button id="copyLinkBtn" class="btn btnGhost" type="button">Kongsi Pautan</button>
+          </div>
+
+          <div class="task">
+            <b>💡 Mutiara Kata</b>
+            <p id="parentTipText">—</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast">Notifikasi</div>
+
+  <script>
+    // ======================================================
+    // CONTENT: 30 HARI - VERSI DEWASA
+    // ======================================================
+    const DEFAULT_BASE = "Ramadan adalah madrasah rohaniah yang mendidik jiwa agar kembali kepada fitrah. Ia bukan sekadar menahan lapar dan dahaga, tetapi sebuah latihan pembersihan hati secara total.";
+
+    function buildBody(item){
+      const out = [];
+      if(item.base) out.push(item.base.trim());
+
+      if(item.story) out.push(`<b>📖 Huraian</b>\n${item.story.trim()}`);
+
+      if(Array.isArray(item.points) && item.points.length){
+        out.push(`<b>✦ Fokus Utama</b>\n- ${item.points.map(s => String(s).trim()).join("\n- ")}`);
+      }
+
+      if(item.doa) out.push(`<b>🤲 Doa Rantaian</b>\n<div class="arab">${item.doa.split('\n')[0]}</div>${item.doa.split('\n')[1] || ''}`);
+
+      return out.join("\n\n").trim();
+    }
+
+    const CONTENT = [
+      {
+        title: "Tajdid Niat & Keikhlasan",
+        base: DEFAULT_BASE,
+        story: "Seringkali kita berpuasa hanya kerana ia sudah menjadi rutin tahunan. Namun, puasa sebenar menuntut kita memperbaharui niat—memfokuskan setiap tindak tanduk hanya kerana Allah. Ikhlas adalah roh kepada amalan; tanpanya amal ibarat tubuh tanpa nyawa.",
+        points: [
+          "Ikhlas bermakna membersihkan amalan daripada pandangan makhluk.",
+          "Nilai puasa di sisi Allah bergantung kepada kualiti ikhlas kita.",
+          "“Sesungguhnya setiap amalan itu bermula dengan niat.” (Hadis Riwayat Bukhari)"
+        ],
+        doa: "اللّهُمَّ اجْعَلْ عَمَلِي خَالِصًا لَكَ\nYa Allah, jadikanlah amalanku ikhlas sepenuhnya kerana-Mu.",
+        mission: "Hari ini, lakukan sekurang-kurangnya satu amal kebaikan tanpa pengetahuan sesiapapun.",
+        question: "Adakah puasa dan kerja kita hari ini sekadar adat, atau benar-benar ibadat?",
+        parentTip: "Pesan Imam Al-Ghazali: 'Beramal tanpa ikhlas ibarat musafir membawa pasir di dalam uncangnya; memberatkan tetapi tidak memberi manfaat.'"
+      },
+      {
+        title: "Puasa Lisan dan Anggota",
+        base: "Berapa ramai orang yang berpuasa tetapi tidak mendapat apa-apa selain lapar dan dahaga? Puncanya adalah lisan yang tidak berpuasa.",
+        story: "Mengumpat, berbohong, dan bertelingkah adalah 'racun' yang membatalkan pahala puasa. Ramadan melatih kita agar diam jika tiada kebaikan untuk diucapkan. Menahan kata-kata yang sia-sia jauh lebih berat berbanding menahan makan.",
+        points: [
+          "Lisan adalah anggota paling mudah menjerumuskan kita ke arah dosa.",
+          "Puasa yang sempurna mencakupi puasa perut, mata, telinga, dan lisan.",
+          "“Sesiapa yang tidak meninggalkan kata-kata dusta, Allah tidak berhajat kepada puasanya.” (Hadis Riwayat Bukhari)"
+        ],
+        doa: "اللّهُمَّ احْفَظْ لِسَانِي عَنِ الْغِيبَةِ وَالنَّمِيمَةِ\nYa Allah, peliharalah lidahku daripada mengumpat dan memfitnah.",
+        mission: "Tahan diri daripada berdebat atau mengkritik orang lain sepanjang hari ini.",
+        question: "Berapa banyak perkataan sia-sia yang keluar dari mulut kita semalam?",
+        parentTip: "Apabila rasa ingin marah atau mengumpat, tarik nafas, beristighfar, dan diam."
+      },
+      {
+        title: "Pengurusan Amarah (Sabar)",
+        base: "Kekuatan seorang mukmin bukan pada keupayaan fizikalnya, tetapi pada kemampuannya mengawal diri saat marah.",
+        story: "Tekanan kerja, jalan raya yang sesak, dan hal-keluarga menguji emosi kita. Ramadan adalah kem latihan sabar. Apabila diprovokasi, Islam mengajar kita untuk berkata, 'Aku sedang berpuasa'. Ini bukan tanda kelemahan, tetapi bukti penguasaan emosi yang tinggi.",
+        points: [
+          "Marah merosakkan kewarasan akal dan meruntuhkan pahala amalan.",
+          "Sabar di saat pertama ditimpa ujian adalah sabar yang sebenar.",
+          "“Bukanlah orang yang kuat itu yang menang bergusti, tetapi yang mampu menahan marahnya.” (Muttafaq 'Alaih)"
+        ],
+        doa: "اللّهُمَّ إِنِّي أَسْأَلُكَ كَلِمَةَ الْحَقِّ فِي الرِّضَا وَالْغَضَبِ\nYa Allah, aku memohon agar dapat berkata benar ketika reda mahupun marah.",
+        mission: "Tahan marah; berikan senyuman jika berhadapan situasi yang menekan perasaan hari ini.",
+        question: "Adakah amarah sering menguasai keputusan hidup saya?",
+        parentTip: "Kemarahan bermula dengan kegilaan dan berakhir dengan penyesalan. Bertangguhlah sebelum bereaksi."
+      },
+      {
+        title: "Tadabbur Al-Quran",
+        base: "Ramadan adalah bulan Al-Quran. Ia diturunkan bukan sekadar untuk dibaca secara laju, tetapi untuk difahami dan diamalkan.",
+        story: "Mengejar khatam Al-Quran adalah amalan mulia, namun membaca dengan tadabbur (penghayatan) membawa kesan yang lebih mendalam kepada hati. Satu ayat yang mengubah akhlak kita lebih baik daripada bacaan tanpa kefahaman.",
+        points: [
+          "Al-Quran adalah surat cinta dan manual kehidupan dari Pencipta.",
+          "Membaca terjemahan dan asbab nuzul menyuburkan iman.",
+          "“Tidakkah mereka menghayati Al-Quran, atau adakah hati mereka telah terkunci?” (Surah Muhammad: 24)"
+        ],
+        doa: "اللّهُمَّ نَوِّرْ قُلُوبَنَا بِنُورِ هِدَايَتِكَ\nYa Allah, terangilah hati kami dengan cahaya petunjuk Al-Quran-Mu.",
+        mission: "Baca sekurang-kurangnya satu muka surat Al-Quran berserta terjemahannya.",
+        question: "Berapa banyak ayat Al-Quran yang telah membentuk peribadi kita hari ini?",
+        parentTip: "Lebihkan kualiti bacaan. Luangkan masa 10 minit merenung makna ayat sebelum tidur."
+      },
+      {
+        title: "Sedekah yang Menyucikan",
+        base: "Rasulullah ﷺ adalah manusia yang paling pemurah, dan baginda lebih pemurah di bulan Ramadan ibarat angin yang bertiup kencang.",
+        story: "Bersedekah bukan bermakna kita kaya, tetapi bermakna kita yakin dengan janji Allah. Sedekah tidak terhad pada wang ringgit; membantu rakan sekerja, memberikan senyuman, dan menyediakan juadah berbuka walau sebiji kurma juga adalah sedekah.",
+        points: [
+          "Sedekah memadamkan kemurkaan Allah dan menolak bala.",
+          "Memberi makan orang berpuasa menyamai pahala orang yang berpuasa.",
+          "“Sedekah itu menghapus dosa seperti air memadamkan api.” (Hadis Riwayat Tirmizi)"
+        ],
+        doa: "اللّهُمَّ اكْفِنِي بِحَلَالِكَ عَنْ حَرَامِكَ\nYa Allah, cukupkanlah aku dengan yang halal, dan jauhkanlah dari yang haram.",
+        mission: "Keluarkan sedikit sedekah subuh atau belikan juadah berbuka untuk seseorang.",
+        question: "Apakah bentuk pengorbanan harta yang sanggup saya keluarkan demi mencari reda Allah?",
+        parentTip: "Ajarkan diri bahawa harta yang sebenar adalah apa yang kita infakkan, bukan apa yang kita simpan."
+      },
+      {
+        title: "Solat Berjemaah & Awal Waktu",
+        base: "Menjaga solat pada awal waktu adalah kayu ukur keutamaan hidup kita. Ia membezakan antara yang meletakkan Allah nombor satu, atau nombor dua.",
+        story: "Kesibukan urusan duniawi sering menjadi alasan kelewatan menunaikan solat. Di bulan Ramadan, mari kita perbaiki 'temujanji' kita dengan Pencipta. Solat awal waktu menenangkan jiwa dan membuahkan keberkatan dalam pengurusan masa.",
+        points: [
+          "Solat fardu adalah benteng dan kewajipan yang tidak boleh diremehkan.",
+          "Lelaki dituntut menghidupkan masjid, wanita menjaga awal waktu di rumah.",
+          "“Amalan yang paling dicintai Allah ialah solat pada awal waktunya.” (Hadis Riwayat Bukhari)"
+        ],
+        doa: "رَبِّ اجْعَلْنِي مُقِيمَ الصَّلَاةِ وَمِنْ ذُرِّيَّتِي\nYa Tuhanku, jadikanlah aku dan zuriat keturunanku orang-orang yang mendirikan solat.",
+        mission: "Rancang jadual kerja agar dapat solat tepat pada waktunya, sebaiknya berjemaah.",
+        question: "Jika kita sentiasa awal untuk mesyuarat, mengapa kita lewat menghadap Allah?",
+        parentTip: "Rezeki dan ketenangan berkait rapat dengan kualiti solat kita. Perbaiki solat, Allah perbaiki hidup kita."
+      },
+      {
+        title: "Menguruskan Rezeki (Tidak Membazir)",
+        base: "Bazar Ramadan sering menjadi tempat tewasnya nafsu. Islam melarang perbuatan israf (berlebih-lebihan).",
+        story: "Sewaktu lapar, semua makanan nampak enak. Namun lumrahnya, perut kita hanya memerlukan sedikit untuk kenyang. Membazir makanan bukan sahaja merugikan kewangan, malah merupakan sifat kawan syaitan yang perlu kita jauhi.",
+        points: [
+          "Berbelanja mengikut keperluan, bukan mengikut kehendak nafsu.",
+          "Membazir mengurangkan rasa syukur dan empati terhadap fakir miskin.",
+          "“Makan dan minumlah, tetapi jangan berlebih-lebihan.” (Surah Al-A'raf: 31)"
+        ],
+        doa: "اللّهُمَّ بَارِكْ لَنَا فِيمَا رَزَقْتَنَا وَقِنَا عَذَابَ النَّارِ\nYa Allah, berkatilah rezeki kami dan peliharalah kami dari azab neraka.",
+        mission: "Beli makanan berbuka sekadar perlu sahaja. Elakkan pembuangan sisa makanan.",
+        question: "Adakah corak perbelanjaan saya mencerminkan kesederhanaan Islam?",
+        parentTip: "Makan untuk beribadah, bukan hidup untuk makan. Berhentilah sebelum terlalu kenyang."
+      },
+      {
+        title: "Syukur atas Nikmat Kecil",
+        base: "Manusia sering melihat ke atas sehingga lupa bersyukur dengan nikmat yang ada di sekelilingnya.",
+        story: "Kesihatan, keupayaan untuk berpuasa, bumbung rumah, dan air bersih sering dianggap biasa. Hakikatnya, nikmat ini dirindui oleh mereka yang sakit dan fakir. Syukur bukan sekadar ucapan 'Alhamdulillah', tetapi redha dalam hati dan taat dalam perbuatan.",
+        points: [
+          "Syukur mengundang penambahan nikmat daripada Allah.",
+          "Melihat orang yang lebih susah menyedarkan kita tentang kelimpahan rahmat-Nya.",
+          "“Demi sesungguhnya! Jika kamu bersyukur nescaya Aku akan tambahi nikmat-Ku.” (Surah Ibrahim: 7)"
+        ],
+        doa: "اللّهُمَّ أَعِنِّي عَلَى ذِكْرِكَ وَشُكْرِكَ وَحُسْنِ عِبَادَتِكَ\nYa Allah, bantulah aku untuk mengingati-Mu, mensyukuri nikmat-Mu, dan memperbaiki ibadahku.",
+        mission: "Tuliskan atau sebutkan 3 nikmat kehidupan yang anda hargai pada hari ini.",
+        question: "Bila kali terakhir saya benar-benar bersyukur atas nikmat kesihatan tubuh badan?",
+        parentTip: "Syukur adalah seni melihat kecukupan dalam kekurangan."
+      },
+      {
+        title: "Keberkatan Sahur",
+        base: "Sahur bukan sekadar mengalas perut, ia adalah amalan sunnah yang sarat dengan keberkatan dan pengampunan.",
+        story: "Bangun di sepertiga malam untuk bersahur memisahkan puasa orang Islam dengan umat terdahulu. Waktu sahur juga adalah waktu keemasan untuk beristighfar, memandangkan doa pada waktu ini sangat dekat untuk dimakbulkan.",
+        points: [
+          "Terdapat keberkatan khusus (barakah) pada hidangan sahur.",
+          "Melewatkan sahur adalah sunnah.",
+          "“Bersahurlah kamu, kerana sesungguhnya pada sahur itu ada keberkatan.” (Muttafaq 'Alaih)"
+        ],
+        doa: "وَبِالْأَسْحَارِ هُمْ يَسْتَغْفِرُونَ\nDan pada waktu akhir malam (sahur) mereka memohon ampun. (Surah Adz-Dzariyat: 18)",
+        mission: "Bangun sahur dan luangkan 3 minit untuk beristighfar sebelum azan Subuh.",
+        question: "Adakah saya bangun sahur kerana lapar fizikal atau memburu rahmat Allah?",
+        parentTip: "Gunakan waktu bersahur untuk merapatkan hubungan keluarga dan bermunajat ringkas."
+      },
+      {
+        title: "Melembutkan Hati (Memaafkan)",
+        base: "Bulan maghfirah (keampunan) ini menuntut kita memohon maaf daripada Allah, dan sewajarnya kita juga memaafkan sesama manusia.",
+        story: "Menyimpan dendam mengotorkan hati dan menghalang ketenangan jiwa. Memaafkan tidak bermaksud kita menyokong kezaliman, tetapi ia bermaksud kita melepaskan diri daripada belenggu emosi negatif demi mencari reda Ilahi.",
+        points: [
+          "Pemaaf adalah sifat penghuni syurga.",
+          "Memaafkan manusia mendekatkan kita kepada keampunan Allah.",
+          "“Jadilah pemaaf dan suruhlah orang mengerjakan yang makruf.” (Surah Al-A'raf: 199)"
+        ],
+        doa: "اللّهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنِّي\nYa Allah, Engkau Maha Pemaaf dan menyukai kemaafan, maka maafkanlah aku.",
+        mission: "Maafkan seseorang yang pernah mengguris hati anda secara rahsia hari ini.",
+        question: "Adakah ego saya lebih besar daripada keinginan mendapat keampunan Allah?",
+        parentTip: "Orang yang paling kuat adalah mereka yang mampu memaafkan kesalahan orang lain tanpa dipinta."
+      },
+      {
+        title: "Memelihara Pandangan",
+        base: "Zaman digital menjadikan dosa mata berada di hujung jari. Puasa adalah perisai pandangan.",
+        story: "Mata adalah jendela hati. Apa yang kita lihat akan mempengaruhi lintasan fikiran dan keadaan rohani kita. Menundukkan pandangan (Ghadul Basar) bukan hanya di luar rumah, tetapi lebih kritikal ketika menatal skrin telefon pintar bersendirian.",
+        points: [
+          "Dosa memandang sesuatu yang haram mencabut kemanisan ibadah.",
+          "Puasa menuntut kita membersihkan algoritma minda dan sosial media.",
+          "“Katakanlah kepada orang-orang mukmin lelaki: hendaklah mereka menahan pandangannya...” (Surah An-Nur: 30)"
+        ],
+        doa: "اللّهُمَّ طَهِّرْ قَلْبِي وَحَصِّنْ فَرْجِي\nYa Allah, sucikanlah hatiku dan peliharalah kemaluanku.",
+        mission: "Kurangkan tatalan media sosial (scroll) yang tidak bermanfaat; gantikan dengan zikir.",
+        question: "Adakah tontonan harian saya mendekatkan atau menjauhkan saya daripada Allah?",
+        parentTip: "Mata yang menangis kerana takutkan Allah tidak akan disentuh api neraka."
+      },
+      {
+        title: "Ukhuwah dan Silaturahim",
+        base: "Hubungan dengan Allah (Hablum Minallah) tidak sempurna tanpa menjaga hubungan sesama manusia (Hablum Minannas).",
+        story: "Ramadan adalah peluang merapatkan jurang persaudaraan. Memutuskan silaturahim adalah dosa besar yang menghalang amalan diangkat ke langit. Sapaan bertanya khabar atau kunjungan ringkas sudah cukup untuk memaut kembali ukhuwah.",
+        points: [
+          "Menyambung silaturahim memanjangkan umur dan meluaskan rezeki.",
+          "Perselisihan merugikan diri dan memutuskan rahmat.",
+          "“Tidak masuk syurga orang yang memutuskan silaturahim.” (Hadis Riwayat Bukhari)"
+        ],
+        doa: "اللّهُمَّ أَلِّفْ بَيْنَ قُلُوبِنَا وَأَصْلِحْ ذَاتَ بَيْنِنَا\nYa Allah, satukanlah hati-hati kami dan perbaikilah hubungan di antara kami.",
+        mission: "Hubungi atau hantar mesej bertanya khabar kepada sahabat/ahli keluarga yang lama tidak disapa.",
+        question: "Adakah wujud kebencian dalam hati saya terhadap saudara se-Islam?",
+        parentTip: "Jangan tunggu mereka datang; mulakan langkah menyambung silaturahim kerana Allah."
+      },
+      {
+        title: "Tanggungjawab Keluarga (Qawwam)",
+        base: "Keluarga adalah amanah terbesar. Ramadan adalah bulan membentuk keluarga sakinah.",
+        story: "Bagi ketua keluarga, memastikan keperluan fizikal dan rohani keluarga terbela adalah kewajipan. Solat berjemaah di rumah, makan sahur bersama, dan tazkirah ringkas sesama ahli keluarga membentuk ekosistem kerohanian yang kukuh.",
+        points: [
+          "Memelihara ahli keluarga dari api neraka adalah kewajipan utama.",
+          "Ketua keluarga perlu menjadi imam, bukan sekadar penyedia kewangan.",
+          "“Wahai orang yang beriman, peliharalah dirimu dan keluargamu dari api neraka.” (Surah At-Tahrim: 6)"
+        ],
+        doa: "رَبَّنَا هَبْ لَنَا مِنْ أَزْوَاجِنَا وَذُرِّيَّاتِنَا قُرَّةَ أَعْيُنٍ وَاجْعَلْنَا لِلْمُتَّقِينَ إِمَامًا\nYa Tuhan kami, anugerahkanlah kepada kami pasangan dan zuriat sebagai penyejuk mata.",
+        mission: "Pimpin satu solat fardu atau solat tarawih berjemaah bersama keluarga di rumah hari ini.",
+        question: "Adakah rumah saya biah (persekitaran) yang mendekatkan penghuninya kepada syurga?",
+        parentTip: "Kepimpinan melalui teladan adalah kaedah tarbiah terbaik."
+      },
+      {
+        title: "Menilai Harga Masa",
+        base: "Masa di bulan Ramadan berdetik lebih pantas. Setiap minit adalah emas yang tidak boleh ditebus kembali.",
+        story: "Masa yang terluang sering dihabiskan dengan tidur atau hiburan berlebihan kononnya kerana penat berpuasa. Hakikatnya, salafus soleh memanfaatkan setiap ruang untuk membaca Quran dan berzikir kerana menyedari gandaan pahalanya.",
+        points: [
+          "Kesihatan dan kelapangan masa adalah dua nikmat yang sering memperdaya manusia.",
+          "Merancang jadual harian memastikan ibadah tidak terabai.",
+          "“Demi masa. Sesungguhnya manusia itu berada dalam kerugian.” (Surah Al-Asr: 1-2)"
+        ],
+        doa: "اللّهُمَّ بَارِكْ لِي فِي وَقْتِي\nYa Allah, berkatilah masa dan usiaku.",
+        mission: "Kurangkan masa melayari internet selama 30 minit dan gantikan dengan istighfar/bacaan Quran.",
+        question: "Ke manakah saya habiskan 24 jam saya hari ini?",
+        parentTip: "Urus masa ibarat anda menguruskan wang; jangan boros pada perkara yang sia-sia."
+      },
+      {
+        title: "Sifat Tawaduk (Rendah Hati)",
+        base: "Orang yang berpuasa sepatutnya semakin tunduk kepada Pencipta dan tidak meninggi diri sesama makhluk.",
+        story: "Lapar dan dahaga meletakkan manusia kembali kepada fitrah kelemahan. Kita sedar bahawa tanpa rezeki Allah, kita tiada daya. Namun awas penyakit ujub (syok sendiri) yang merasa diri lebih mulia hanya kerana amal ibadah yang banyak.",
+        points: [
+          "Tawaduk mengangkat darjat manusia di sisi Allah.",
+          "Sombong menghalang pintu syurga.",
+          "“Sesiapa yang merendah diri kerana Allah, Allah akan mengangkat darjatnya.” (Hadis Riwayat Muslim)"
+        ],
+        doa: "اللّهُمَّ أَحْيِنِي مِسْكِينًا وَأَمِتْنِي مِسْكِينًا\nYa Allah, hidupkan dan matikanlah aku dalam keadaan merendah diri.",
+        mission: "Layan seseorang yang berstatus lebih rendah dari anda (seperti tukang cuci/pengawal) dengan penuh rasa hormat.",
+        question: "Adakah ibadah ini menundukkan hatiku, atau membesarkan egoku?",
+        parentTip: "Amalan yang disulami ujub (rasa kagum diri) menghancurkan timbangan pahala kelak."
+      },
+      {
+        title: "Integriti di Tempat Kerja",
+        base: "Puasa menuntut kejujuran absolut. Tiada siapa tahu kita berpuasa melainkan Allah dan diri sendiri. Inilah integriti.",
+        story: "Jika kita tidak makan curi-curi kerana sedar Allah Maha Melihat, maka logiknya kita juga tidak akan culas waktu kerja, menipu tuntutan (claim), atau mengamalkan rasuah. Puasa melatih integriti profesional.",
+        points: [
+          "Bekerja dengan jujur adalah ibadah dan mencari rezeki halal.",
+          "Culas waktu bekerja merosakkan keberkatan gaji.",
+          "“Sesungguhnya Allah mencintai seseorang yang apabila melakukan sesuatu kerja, dia melakukannya dengan tekun.” (Hadis Riwayat Baihaqi)"
+        ],
+        doa: "اللّهُمَّ اكْفِنِي بِحَلَالِكَ عَنْ حَرَامِكَ\nYa Allah, cukupkanlah aku dengan rezeki yang halal dan jauhkan dari yang haram.",
+        mission: "Siapkan amanah dan tugasan kerja hari ini dengan penuh fokus tanpa melengah masa.",
+        question: "Adakah hasil gaji bulan ini 100% bersih dan berkat?",
+        parentTip: "Puasa perut daripada makanan batal bila waktu Maghrib, puasa perut daripada rezeki haram wajib berpanjangan."
+      },
+      {
+        title: "Mengingati Kematian (Zikrul Maut)",
+        base: "Ramadan tahun ini mungkin yang terakhir buat kita. Menziarahi kematian mengingatkan titik akhir setiap insan.",
+        story: "Setiap hari kita mendengar berita kematian tanpa mengira usia. Mengingati mati bukanlah untuk melemahkan semangat hidup, tetapi sebagai motivasi untuk melakukan amalan terbaik, melunaskan hutang, dan bertaubat dengan segera.",
+        points: [
+          "Kematian adalah nasihat yang diam.",
+          "Pemutus kelazatan dunia (maut) menyedarkan kita tentang negeri akhirat.",
+          "“Perbanyakkanlah mengingati pemutus segala kelazatan iaitu kematian.” (Hadis Riwayat Tirmizi)"
+        ],
+        doa: "اللّهُمَّ اخْتِمْ لَنَا بِحُسْنِ الْخَاتِمَةِ\nYa Allah, akhirilah hayat kami dengan pengakhiran yang baik (husnul khatimah).",
+        mission: "Renung sejenak, jika hari ini hari terakhir hidup, apa hutang dan maaf yang perlu diselesaikan?",
+        question: "Adakah bekalan amal saya cukup jika dipanggil menghadap Ilahi malam ini?",
+        parentTip: "Orang yang cerdik adalah orang yang paling banyak mengingati mati dan bersiap sedia untuknya."
+      },
+      {
+        title: "Istighfar Penghapus Dosa",
+        base: "Tiada manusia yang suci daripada dosa. Ramadan ibarat sungai mengalir yang membersihkan daki-daki maksiat.",
+        story: "Sifat sombong menghalang lidah memohon keampunan. Istighfar membawa kelegaan, membuka pintu rezeki, dan memberikan jalan keluar daripada kesempitan hidup. Basahkan lidah sentiasa dengan 'Astaghfirullah'.",
+        points: [
+          "Istighfar adalah kunci penyelesaian pelbagai masalah hidup.",
+          "Allah sangat gembira menerima taubat hamba-Nya.",
+          "“Mohonlah ampun kepada Tuhanmu... nescaya Dia menurunkan hujan rahmat kepada kamu.” (Surah Nuh: 10-11)"
+        ],
+        doa: "أَسْتَغْفِرُ اللَّهَ الْعَظِيمَ الَّذِي لَا إِلَهَ إِلَّا هُوَ الْحَيَّ الْقَيُّومَ وَأَتُوبُ إِلَيْهِ\nAku memohon ampun kepada Allah yang tiada Tuhan melainkan-Nya, Yang Maha Hidup, dan aku bertaubat kepada-Nya.",
+        mission: "Lafazkan istighfar 100 kali hari ini dengan penghayatan.",
+        question: "Sejauh manakah keyakinan saya terhadap sifat Maha Pengampun Allah?",
+        parentTip: "Jangan pernah jemu bertaubat, kerana Allah tidak pernah jemu mengampunkan."
+      },
+      {
+        title: "Doa Mustajab dan Harapan",
+        base: "Doa orang yang berpuasa ketika berbuka adalah antara doa yang tidak ditolak oleh Allah.",
+        story: "Kita terlalu sibuk menyiapkan juadah sehingga melupakan waktu emas untuk berdoa beberapa minit sebelum azan Maghrib. Angkatlah tangan, adukan masalah kesihatan, bebanan hutang, keluarga, dan nasib ummah kepada Yang Maha Mendengar.",
+        points: [
+          "Doa adalah senjata orang mukmin dan otaknya ibadah.",
+          "Tiga golongan doanya tidak ditolak: pemimpin adil, orang berpuasa hingga berbuka, dan doa orang dizalimi.",
+          "“Dan apabila hamba-hamba-Ku bertanya kepadamu mengenai Aku, beritahulah bahawa Aku sangat dekat.” (Surah Al-Baqarah: 186)"
+        ],
+        doa: "رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً وَفِي الْآخِرَةِ حَسَنَةً وَقِنَا عَذَابَ النَّارِ\nYa Tuhan kami, berikanlah kami kebaikan di dunia dan akhirat, serta peliharalah kami dari azab neraka.",
+        mission: "Kosongkan masa 5 minit sebelum berbuka khusus untuk berdoa bersungguh-sungguh.",
+        question: "Bila kali terakhir saya menangis teresak-esak di dalam doa?",
+        parentTip: "Jangan hanya minta syurga, minta juga keupayaan beramal untuk mencapainya."
+      },
+      {
+        title: "Berbaik Sangka kepada Allah (Husnudzon)",
+        base: "Banyak perkara berlaku dalam hidup tidak menepati kehendak kita. Berbaik sangka kepada ketetapan Ilahi menenangkan jiwa.",
+        story: "Ujian kehilangan, sakit, atau kemelesetan kewangan sering menggugat iman. Ramadan mendidik kita bahawa setiap yang pahit itu ada manisnya di kemudian hari. Allah tahu apa yang terbaik buat hamba-Nya, lebih daripada hamba itu tahu.",
+        points: [
+          "Ketenangan hadir apabila kita reda dengan takdir.",
+          "Allah bertindak mengikut sangkaan hamba-Nya.",
+          "“Boleh jadi kamu membenci sesuatu padahal ia amat baik bagimu...” (Surah Al-Baqarah: 216)"
+        ],
+        doa: "اللّهُمَّ رَضِّنِي بِقَضَائِكَ\nYa Allah, jadikanlah aku hamba yang reda dengan ketentuan-Mu.",
+        mission: "Ucapkan Alhamdulillah atas sekurang-kurangnya satu ujian atau kesukaran hari ini.",
+        question: "Adakah saya ikhlas menerima teguran Allah melalui ujian kehidupan?",
+        parentTip: "Takdir tidak selalu sesuai dengan perancangan kita, tetapi takdir sentiasa sempurna."
+      },
+      {
+        title: "Qiyamullail: Menghidupkan Malam",
+        base: "10 malam terakhir adalah kemuncak Ramadan. Meninggalkan keselesaan tilam adalah bukti cinta hamba kepada Penciptanya.",
+        story: "Saat manusia lena dibuai mimpi, ada sekumpulan hamba yang berdiri, rukuk, dan sujud merintih keampunan. Tahajud membersihkan hati, mencerahkan wajah, dan membina karisma rohani (wibawa) yang hebat di siang hari.",
+        points: [
+          "Menghidupkan sepertiga malam adalah kebiasaan orang-orang soleh.",
+          "Waktu tahajud adalah masa pintu rahmat terbuka luas.",
+          "“Dan pada sebahagian malam hari bersembahyang tahajudlah kamu sebagai suatu ibadah tambahan...” (Surah Al-Isra': 79)"
+        ],
+        doa: "اللّهُمَّ ارْزُقْنِي حُبَّكَ وَحُبَّ مَنْ يَنْفَعُنِي حُبُّهُ عِنْدَكَ\nYa Allah, rezekikan daku kecintaan kepada-Mu dan mencintai orang yang cintanya bermanfaat di sisi-Mu.",
+        mission: "Bangun 15 minit lebih awal dari kebiasaan sahur untuk menunaikan solat Tahajud 2 rakaat.",
+        question: "Berapa kerat usaha saya untuk mengejar kehebatan kerohanian Lailatul Qadar?",
+        parentTip: "Sedikit yang berterusan (2 rakaat setiap malam) lebih baik daripada banyak yang bermusim."
+      },
+      {
+        title: "Memelihara Kesihatan Jasmani",
+        base: "Tubuh yang sihat adalah amanah, ia membolehkan kita beribadah dan mencari rezeki dengan efisien.",
+        story: "Islam membenci kemudaratan. Makan secara semberono (berlebihan lemak/gula) waktu malam merosakkan badan. Puasa saintifik terbukti mampu membaik pulih sel badan (autophagy), namun ia musnah jika pola makan buka puasa kita tidak sihat.",
+        points: [
+          "Mukmin yang kuat jasmani lebih dicintai Allah.",
+          "Kesihatan menentukan kualiti ibadah jangka panjang.",
+          "“Mukmin yang kuat lebih baik dan lebih dicintai oleh Allah daripada mukmin yang lemah.” (Hadis Riwayat Muslim)"
+        ],
+        doa: "اللّهُمَّ عَافِنِي فِي بَدَنِي، اللّهُمَّ عَافِنِي فِي سَمْعِي، اللّهُمَّ عَافِنِي فِي بَصَرِي\nYa Allah, berikanlah kesihatan pada badanku, pendengaranku, dan penglihatanku.",
+        mission: "Amalkan pengambilan buah dan air kosong yang mencukupi; kurangkan minuman manis.",
+        question: "Adakah pola pemakanan saya di bulan puasa mencerminkan disiplin atau kerakusan?",
+        parentTip: "Kesihatan tubuh membantumu sujud lebih lama. Jagalah ia."
+      },
+      {
+        title: "Adab Bersosial & Fitnah Dunia",
+        base: "Bulan puasa mendidik kita menapis setiap maklumat dan berita sebelum ditularkan. Jangan menjadi ejen fitnah.",
+        story: "Kecaman, 'membawang', dan menyebarkan berita palsu (fake news) membatalkan ganjaran puasa. Cukup seseorang itu digelar pendusta jika dia menyebarkan segala yang didengarinya tanpa usul periksa (tabayyun).",
+        points: [
+          "Membawa mulut dan fitnah merosakkan masyarakat.",
+          "Tabayyun (selidik dulu) adalah wajib di dalam Islam.",
+          "“Wahai orang beriman! Jika datang fasik membawa berita, selidikilah kebenarannya...” (Surah Al-Hujurat: 6)"
+        ],
+        doa: "اللّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ مُنْكَرَاتِ الْأَخْلَاقِ وَالْأَعْمَالِ وَالْأَهْوَاءِ\nYa Allah, aku berlindung dengan-Mu dari akhlak, amal, dan hawa nafsu yang mungkar.",
+        mission: "Jangan kongsikan sebarang berita yang anda tidak pasti kebenarannya hari ini.",
+        question: "Berapa banyak persepsi buruk yang telah saya bina di minda orang lain?",
+        parentTip: "Mendiamkan diri daripada perdebatan kosong di media sosial adalah satu kemenangan."
+      },
+      {
+        title: "Tanggungjawab Terhadap Ummah",
+        base: "Ramadan menyedarkan kita tentang kelaparan fakir miskin dan kesengsaraan saudara kita di zon konflik (seperti Palestin).",
+        story: "Umat Islam umpama satu tubuh; jika satu anggota sakit, seluruh badan akan merasainya. Doa, infak berterusan, dan boikot strategik membuktikan kita tidak hidup dalam kepompong pentingkan diri sendiri.",
+        points: [
+          "Doa dan solidariti adalah senjata umat Islam.",
+          "Membantu setakat yang mampu, bukan mengabaikan sepenuhnya jika tidak mampu semua.",
+          "“Perumpamaan orang mukmin dalam saling mencintai ibarat satu tubuh.” (Hadis Riwayat Muslim)"
+        ],
+        doa: "اللّهُمَّ انْصُرْ إِخْوَانَنَا الْمُسْتَضْعَفِينَ فِي كُلِّ مَكَانٍ\nYa Allah, bantulah saudara-saudara kami yang tertindas di mana jua mereka berada.",
+        mission: "Sisipkan doa khusus buat umat Islam di Palestin dan kawasan bergolak dalam sujud atau selepas solat.",
+        question: "Sejauh mana saya bersimpati dan bertindak membantu kesukaran ummah secara praktikal?",
+        parentTip: "Ajar diri untuk menangisi derita ummah, kerana itu tanda iman masih bernyawa."
+      },
+      {
+        title: "Lailatul Qadar: Malam Seribu Bulan",
+        base: "Memburu Lailatul Qadar adalah pelaburan akhirat yang paling menguntungkan bagi umat akhir zaman.",
+        story: "Ganjaran beramal pada malam ini menyamai pahala 83 tahun 4 bulan. Oleh kerana umur umat Muhammad ﷺ pendek, Lailatul Qadar adalah anugerah eksklusif untuk kita mengejar ganjaran pahala umat nabi terdahulu.",
+        points: [
+          "Satu malam yang lebih baik nilainya dari seribu bulan.",
+          "Malam turunnya para malaikat membawa rahmat dan kesejahteraan.",
+          "“Malam Al-Qadr itu lebih baik daripada seribu bulan.” (Surah Al-Qadr: 3)"
+        ],
+        doa: "اللّهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنِّي\nYa Allah, sesungguhnya Engkau Maha Pemaaf, suka memaafkan, maka maafkanlah diriku.",
+        mission: "Tingkatkan intensiti ibadah (qiyam, bacaan Quran, zikir, infak) pada 10 malam terakhir ini.",
+        question: "Jika ini adalah Ramadan terakhir saya, sudah cukupkah usaha saya memburu rahmat-Nya?",
+        parentTip: "Sembunyikan kepenatanmu siang hari, bangun tegak di malam hari."
+      },
+      {
+        title: "Istiqamah (Ketekunan Beramal)",
+        base: "Konsisten adalah cabaran paling besar. Mengapa masjid penuh awal Ramadan, tetapi lengang di hujungnya?",
+        story: "Nilai iman bukan diukur pada permulaan (sprint), tetapi pada keupayaan bertahan hingga ke garisan penamat (marathon). Allah mencintai amalan yang sedikit tetapi dikerjakan berterusan dan tanpa putus.",
+        points: [
+          "Amalan yang berterusan akan melahirkan watak yang baik.",
+          "Istiqamah mengelakkan kita menjadi 'hamba Ramadan' (hanya beribadah dalam bulan puasa).",
+          "“Dan beribadahlah kepada Tuhanmu sehingga datang kepadamu kematian.” (Surah Al-Hijr: 99)"
+        ],
+        doa: "يَا مُقَلِّبَ الْقُلُوبِ ثَبِّتْ قَلْبِي عَلَى دِينِكَ\nWahai Tuhan yang membolak-balikkan hati, tetapkanlah hatiku di atas agama-Mu.",
+        mission: "Pilih satu amalan ringkas (contoh: sedekah harian / dhuha / selawat) dan tekadkan untuk terus buat.",
+        question: "Adakah graf ibadah saya menaik, atau semakin menurun di fasa akhir ini?",
+        parentTip: "Biarlah sedikit, asalkan berterusan. Momentum lebih penting daripada keghairahan mendadak."
+      },
+      {
+        title: "Menjaga Hak Jiran Tetangga",
+        base: "Islam meletakkan kedudukan jiran sangat tinggi. Mereka orang pertama yang datang membantu di saat kecemasan.",
+        story: "Adab berjiran makin terhakis di bandar. Kita berpuasa, tetapi jiran terganggu dengan bunyi bising atau kenderaan menghalang laluan. Keimanan yang sempurna terkait rapat dengan ketenangan jiran terhadap kita.",
+        points: [
+          "Memberi makan dan berbuat baik kepada jiran adalah sunnah.",
+          "Menyakiti jiran boleh membawa akibat di akhirat.",
+          "“Sesiapa yang beriman kepada Allah dan hari Akhirat, maka janganlah dia menyakiti jirannya.” (Hadis Riwayat Bukhari)"
+        ],
+        doa: "اللّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ جَارِ السُّوءِ\nYa Allah, aku berlindung dengan-Mu daripada jiran yang buruk.",
+        mission: "Tersenyum dan bertegur sapa dengan jiran, atau kongsi juadah berbuka walau sedikit.",
+        question: "Pernahkah kelakuan atau lisan saya menyakiti hati jiran tetangga?",
+        parentTip: "Kebaikan yang menembusi tembok rumah adalah dakwah yang paling berkesan."
+      },
+      {
+        title: "Meninggalkan Perkara Sia-sia (Lagha)",
+        base: "Kualiti puasa berkadar terus dengan kemampuan kita menghindari perkara kosong (lagha) yang merosakkan produktiviti.",
+        story: "Hiburan melampau, melepak tanpa arah tujuan, dan perbualan gosip kosong. Islam menuntut mukmin menghargai setiap inci hayat dengan pengisian bermakna, apatah lagi di bulan gandaan pahala.",
+        points: [
+          "Meninggalkan perkara sia-sia adalah tanda kesempurnaan iman seseorang.",
+          "Fokus pada matlamat kerohanian dan matlamat hidup.",
+          "“Di antara kebaikan Islam seseorang ialah meninggalkan apa yang tidak bermanfaat baginya.” (Hadis Riwayat Tirmizi)"
+        ],
+        doa: "اللّهُمَّ أَلْهِمْنِي رُشْدِي وَأَعِذْنِي مِنْ شَرِّ نَفْسِي\nYa Allah, ilhamkanlah kepadaku kebenaran dan lindungilah aku dari keburukan jiwaku.",
+        mission: "Kenal pasti satu 'distraction' harian anda (cth: video pendek) dan elakkan buat hari ini.",
+        question: "Berapa jam masa produktif saya hilang ditelan perkara lagha setiap minggu?",
+        parentTip: "Fokus adalah mata wang paling bernilai abad ini. Peliharalah fokus minda anda."
+      },
+      {
+        title: "Husnul Khatimah Ramadan",
+        base: "Nilai setiap amal ditentukan pada pengakhirannya. Bagaimana kita melabuhkan tirai Ramadan?",
+        story: "Di penghujung Ramadan, tingkatkan taubat. Usah sibuk memikirkan persiapan perayaan raya semata-mata sehingga solat tarawih ditinggalkan dan witir diabaikan. Tangisi pemergian Ramadan yang pasti tidak akan kembali tahun ini.",
+        points: [
+          "Tanda puasa diterima adalah wujudnya perubahan diri ke arah lebih baik.",
+          "Menutup amal dengan istighfar kerana amalan manusia sentiasa ada cacat celanya.",
+          "“Sesungguhnya amalan itu dinilai pada pengakhirannya.” (Hadis Riwayat Bukhari)"
+        ],
+        doa: "اللّهُمَّ اجْعَلْ خَيْرَ عُمْرِي آخِرَهُ وَخَيْرَ عَمَلِي خَوَاتِمَهُ\nYa Allah, jadikanlah sebaik-baik umurku pada penghujungnya, dan sebaik-baik amalku pada penutupnya.",
+        mission: "Lakukan muhasabah mendalam; catat perubahan positif yang ingin dikekalkan selepas Ramadan.",
+        question: "Adakah diri saya hari ini lebih baik berbanding hari pertama Ramadan lalu?",
+        parentTip: "Perpisahan yang paling mengundang sedih adalah perpisahan dengan bulan rahmat, kerana tiada jaminan umur kita bertemu lagi."
+      },
+      {
+        title: "Kemenangan Syawal & Fitrah",
+        base: "Hari Raya Aidilfitri adalah perayaan mensyukuri kemenangan menundukkan hawa nafsu, bukan perayaan membalas dendam selera makan.",
+        story: "Ramadan selesai, tetapi Tuhan Ramadan adalah Tuhan yang sama di bulan Syawal. Ujian sebenar bermula esok. Mampukah kita kekalkan status taqwa? Kemenangan hakiki adalah kekalnya ketaatan walaupun selepas Ramadan berlalu.",
+        points: [
+          "Syawal adalah bulan kemenangan memelihara fitrah diri.",
+          "Berhati-hati dengan dosa ikhtilat, membazir, dan mengumpat pada hari raya.",
+          "“Barang siapa berpuasa Ramadan kemudian mengikutinya dengan enam hari di bulan Syawal, seolah-olah dia berpuasa setahun.” (Hadis Riwayat Muslim)"
+        ],
+        doa: "تَقَبَّلَ اللَّهُ مِنَّا وَمِنْكُمْ\nSemoga Allah menerima amalan (puasa dan ibadah) daripada kami dan daripada kamu.",
+        mission: "Niatkan siap-siap untuk menunaikan puasa sunat enam Syawal.",
+        question: "Apakah 'habit' buruk pra-Ramadan yang telah berjaya saya lenyapkan sepenuhnya?",
+        parentTip: "Pakailah pakaian taqwa, kerana ia lebih indah daripada baju raya yang baharu."
+      }
+    ];
+
+    // Progress Storage (Safe LS / Cookie)
+    const KEY = "tazkirah_dewasa_v1";
+    const StorageSafe = (() => {
+      function canUseLS(){
+        try{ localStorage.setItem("__tst__","1"); localStorage.removeItem("__tst__"); return true; }
+        catch(e){ return false; }
+      }
+      const useLS = canUseLS();
+      function getCookie(n){
+        const m = document.cookie.match(new RegExp("(^| )" + n + "=([^;]+)"));
+        return m ? decodeURIComponent(m[2]) : null;
+      }
+      function setCookie(n, v, d=365){
+        const dt = new Date(); dt.setTime(dt.getTime() + d*24*60*60*1000);
+        document.cookie = `${n}=${encodeURIComponent(v)}; expires=${dt.toUTCString()}; path=/`;
+      }
+      return {
+        get: () => { try{ return useLS ? localStorage.getItem(KEY) : getCookie(KEY); } catch(e){ return null; } },
+        set: (v) => { try{ useLS ? localStorage.setItem(KEY, v) : setCookie(KEY, v); } catch(e){} },
+        clear: () => { try{ if(useLS) localStorage.removeItem(KEY); else setCookie(KEY, "", -1); } catch(e){} }
+      };
+    })();
+
+    let done = new Set();
+    function loadDone(){
+      try{
+        const raw = StorageSafe.get();
+        if(raw) {
+          const arr = JSON.parse(raw);
+          if(Array.isArray(arr)) done = new Set(arr);
+        }
+      }catch(e){}
+    }
+    function saveDone(){ StorageSafe.set(JSON.stringify(Array.from(done))); }
+
+    // UI Elements
+    const gridEl = document.getElementById("grid");
+    const searchEl = document.getElementById("searchInput");
+    const resetBtn = document.getElementById("resetBtn");
+    const overlay = document.getElementById("modalOverlay");
+    const closeBtn = document.getElementById("closeBtn");
+    
+    const modalTitle = document.getElementById("modalTitle");
+    const modalSub = document.getElementById("modalSub");
+    const tazkirahText = document.getElementById("tazkirahText");
+    const missionText = document.getElementById("missionText");
+    const questionText = document.getElementById("questionText");
+    const parentTipText = document.getElementById("parentTipText");
+    
+    const markDoneBtn = document.getElementById("markDoneBtn");
+    const copyLinkBtn = document.getElementById("copyLinkBtn");
+    const toast = document.getElementById("toast");
+    let currentDay = 1;
+
+    function showToast(msg){
+      toast.textContent = msg;
+      toast.classList.add("show");
+      setTimeout(()=> toast.classList.remove("show"), 2000);
+    }
+
+    function lockBodyScroll(lock){
+      if(lock){
+        document.body.style.overflow = "hidden";
+      }else{
+        document.body.style.overflow = "";
+      }
+    }
+
+    function openModal(day){
+      const item = CONTENT[day - 1];
+      if(!item) return;
+      currentDay = day;
+
+      modalTitle.textContent = `Hari ${day}: ${item.title}`;
+      tazkirahText.innerHTML = buildBody(item).replace(/\n/g, "<br/>");
+      
+      missionText.textContent = item.mission || "—";
+      questionText.textContent = item.question || "—";
+      parentTipText.textContent = item.parentTip || "—";
+
+      updateDoneButtonState();
+
+      overlay.classList.add("open");
+      lockBodyScroll(true);
+      window.location.hash = `hari-${day}`;
+
+      const body = overlay.querySelector(".modalBody");
+      if(body) body.scrollTop = 0;
+      overlay.scrollTop = 0;
+    }
+
+    function closeModal(){
+      overlay.classList.remove("open");
+      lockBodyScroll(false);
+      history.pushState(null, null, ' '); // remove hash cleanly
+    }
+
+    function updateDoneButtonState() {
+      if(done.has(currentDay)) {
+        markDoneBtn.innerHTML = "✓ Selesai Dibaca";
+        markDoneBtn.style.background = "var(--mint)";
+      } else {
+        markDoneBtn.innerHTML = "Tandakan Selesai";
+        markDoneBtn.style.background = "var(--brand2)";
+      }
+    }
+
+    function toggleDone(){
+      if(done.has(currentDay)) {
+        done.delete(currentDay);
+        showToast("Tanda selesai dibuang");
+      } else {
+        done.add(currentDay);
+        showToast("Telah diselesaikan ✅");
+      }
+      saveDone();
+      renderGrid(searchEl.value);
+      updateDoneButtonState();
+    }
+
+    function copyLink(day){
+      const base = window.location.origin + window.location.pathname;
+      const url = `${base}#hari-${day}`;
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(url)
+          .then(()=> showToast("Pautan disalin 🔗"))
+          .catch(()=> fallbackCopy(url));
+      } else {
+        fallbackCopy(url);
+      }
+    }
+
+    function fallbackCopy(url) {
+      const ta = document.createElement("textarea");
+      ta.value = url;
+      ta.style.position = "fixed";  // Avoid scrolling
+      document.body.appendChild(ta);
+      ta.focus();
+      ta.select();
+      try {
+        document.execCommand("copy");
+        showToast("Pautan disalin 🔗");
+      } catch (err) {
+        showToast("Gagal menyalin pautan");
+      }
+      document.body.removeChild(ta);
+    }
+
+    function renderGrid(query=""){
+      gridEl.innerHTML = "";
+      const q = (query || "").trim().toLowerCase();
+
+      const list = CONTENT.map((c, i) => ({
+        day: i + 1,
+        title: c.title,
+        searchText: (c.title + " " + (c.base||"") + " " + (c.story||"") + " " + (c.points||[]).join(" ")).toLowerCase()
+      })).filter(d => !q || d.searchText.includes(q));
+
+      for(const d of list){
+        const card = document.createElement("div");
+        card.className = "dayCard" + (done.has(d.day) ? " done" : "");
+        card.setAttribute("role","button");
+        card.setAttribute("tabindex","0");
+        card.setAttribute("aria-label", `Hari ${d.day}: ${d.title}`);
+
+        card.innerHTML = `
+          <div class="badgeDone">✓</div>
+          <div class="dayLabel">HARI</div>
+          <div class="dayNum">${d.day}</div>
+        `;
+
+        card.addEventListener("click", () => openModal(d.day));
+        card.addEventListener("keydown", (e)=>{
+          if(e.key === "Enter" || e.key === " ") openModal(d.day);
+        });
+
+        gridEl.appendChild(card);
+      }
+
+      if(list.length === 0){
+        const empty = document.createElement("div");
+        empty.style.gridColumn = "1 / -1";
+        empty.style.background = "rgba(255,255,255,.9)";
+        empty.style.border = "1px solid rgba(194,168,141,.3)";
+        empty.style.borderRadius = "14px";
+        empty.style.padding = "16px";
+        empty.style.textAlign = "center";
+        empty.innerHTML = `
+          <div style="font-weight:600; color: var(--brand2); margin-bottom: 4px;">Tiada padanan ditemui</div>
+          <div style="color:var(--muted); font-size:14px;">Cuba carian lain seperti <b>"niat"</b>, <b>"quran"</b>, atau <b>"sedekah"</b>.</div>
+        `;
+        gridEl.appendChild(empty);
+      }
+    }
+
+    // Events
+    searchEl.addEventListener("input", () => renderGrid(searchEl.value));
+
+    resetBtn.addEventListener("click", ()=>{
+      if(confirm("Anda pasti mahu reset semula bacaan?")){
+        done.clear();
+        StorageSafe.clear();
+        renderGrid(searchEl.value);
+        showToast("Sejarah bacaan direset");
+      }
+    });
+
+    closeBtn.addEventListener("click", closeModal);
+
+    overlay.addEventListener("click", (e)=>{
+      const modal = overlay.querySelector(".modal");
+      if(!modal) return;
+      if(e.target === overlay) closeModal();
+    });
+
+    window.addEventListener("keydown", (e)=>{
+      if(e.key === "Escape" && overlay.classList.contains("open")) closeModal();
+    });
+
+    markDoneBtn.addEventListener("click", toggleDone);
+    copyLinkBtn.addEventListener("click", ()=> copyLink(currentDay));
+
+    function handleHash(){
+      const h = (window.location.hash || "").trim();
+      const m = h.match(/^#hari-(\d{1,2})$/);
+      if(m){
+        const day = parseInt(m[1],10);
+        if(day >= 1 && day <= 30) openModal(day);
+      }
+    }
+    window.addEventListener("hashchange", handleHash);
+
+    // Init
+    loadDone();
+    renderGrid("");
+    handleHash();
+  </script>
+</body>
+</html>
