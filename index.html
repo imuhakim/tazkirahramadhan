@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1" />
-  <title>Tazkirah Ramadan — Refleksi Harian</title>
-  <meta name="description" content="Tazkirah Ramadan: 30 hari refleksi, inspirasi, dan amalan rohani harian untuk Muslim." />
+  <title>Tazkirah Ramadan — Muhasabah Harian</title>
+  <meta name="description" content="Tazkirah Ramadan: 30 hari muhasabah, inspirasi, dan amalan rohani harian untuk Muslim." />
   <meta name="color-scheme" content="light only" />
 
   <!-- Elegant readable fonts for adults -->
@@ -269,6 +269,23 @@
       letter-spacing: 0.02em;
     }
 
+    /* Footer styling */
+    .site-footer {
+      text-align: center;
+      margin-top: 36px;
+      padding: 0 16px;
+      color: var(--muted);
+      font-size: 13px;
+      line-height: 1.6;
+    }
+    .site-footer p {
+      margin: 4px 0;
+    }
+    .site-footer b {
+      color: var(--brand2);
+      font-weight: 600;
+    }
+
     /* MODAL: Adult Theme */
     .modalOverlay{
       position: fixed;
@@ -479,6 +496,8 @@
       .dayCard{ min-height: 75px; padding: 10px 6px; border-radius: 12px; }
       .dayNum{ font-size: 26px; }
 
+      .site-footer { margin-top: 28px; font-size: 12px; }
+
       .modal{ max-height: calc(100dvh - 20px); }
       .modalHeader{ padding: 20px 16px 16px; }
       .modalTitle{ font-size: 20px; }
@@ -508,11 +527,10 @@
         <div class="titleBlock">
           <div class="kicker">Tazkirah Harian</div>
           <h1 class="mainTitle">Masjid As Siddiq Bandar Seri Iskandar</h1>
-          <p class="subTitle">Ramadan 1446H • Refleksi & Amal</p>
+          <p class="subTitle">Ramadan 1446H • Muhasabah & Amal</p>
         </div>
 
         <div class="logoWrap" title="Masjid As-Siddiq, Bandar Seri Iskandar">
-          <!-- Boleh letakkan URL gambar sebenar -->
           <img
             src="logomasjid.jpeg"
             alt="Logo Masjid"
@@ -525,8 +543,8 @@
 
       <div class="searchWrap">
         <div class="searchIcon">✦</div>
-        <input id="searchInput" class="searchInput" type="text" placeholder="Cari refleksi harian..." />
-        <button id="resetBtn" class="chipBtn" type="button" title="Reset tanda siap">Reset ↻</button>
+        <input id="searchInput" class="searchInput" type="text" placeholder="Cari muhasabah harian..." />
+        <button id="resetBtn" class="chipBtn" type="button" title="Reset tanda siap">Set Semula ↻</button>
       </div>
 
       <div id="grid" class="grid" aria-label="Senarai Hari Tazkirah"></div>
@@ -536,6 +554,12 @@
         <span class="miniPill">Tanda ✅ setelah selesai</span>
       </div>
     </section>
+
+    <!-- Site Footer Information -->
+    <div class="site-footer">
+      <p>Hak Cipta Terpelihara © Masjid As-Siddiq Bandar Seri Iskandar, Perak.</p>
+      <p>Hubungi webmaster (<b>Ustaz Hamim 013-4550640</b>) untuk sebarang penambahbaikan.</p>
+    </div>
   </div>
 
   <!-- Modal -->
@@ -544,7 +568,7 @@
       <div class="modalHeader">
         <div>
           <h3 id="modalTitle" class="modalTitle">Hari 1: ...</h3>
-          <p id="modalSub" class="modalSub">Refleksi harian untuk hati dan amal</p>
+          <p id="modalSub" class="modalSub">Tazkirah harian untuk penyucian hati dan amal</p>
         </div>
         <button id="closeBtn" class="closeBtn" aria-label="Tutup">✕</button>
       </div>
@@ -557,12 +581,12 @@
 
         <div class="sideCard">
           <div class="task">
-            <b>🎯 Tindakan Harian</b>
+            <b>🎯 Amalan Harian</b>
             <p id="missionText">—</p>
           </div>
 
           <div class="task">
-            <b>💭 Refleksi Kendiri</b>
+            <b>💭 Muhasabah Diri</b>
             <p id="questionText">—</p>
           </div>
 
@@ -584,7 +608,7 @@
 
   <script>
     // ======================================================
-    // CONTENT: 30 HARI - VERSI DEWASA
+    // CONTENT: 30 HARI - VERSI DEWASA (BAHASA MELAYU STANDARD)
     // ======================================================
     const DEFAULT_BASE = "Ramadan adalah madrasah rohaniah yang mendidik jiwa agar kembali kepada fitrah. Ia bukan sekadar menahan lapar dan dahaga, tetapi sebuah latihan pembersihan hati secara total.";
 
@@ -635,7 +659,7 @@
       {
         title: "Pengurusan Amarah (Sabar)",
         base: "Kekuatan seorang mukmin bukan pada keupayaan fizikalnya, tetapi pada kemampuannya mengawal diri saat marah.",
-        story: "Tekanan kerja, jalan raya yang sesak, dan hal-keluarga menguji emosi kita. Ramadan adalah kem latihan sabar. Apabila diprovokasi, Islam mengajar kita untuk berkata, 'Aku sedang berpuasa'. Ini bukan tanda kelemahan, tetapi bukti penguasaan emosi yang tinggi.",
+        story: "Tekanan kerja, jalan raya yang sesak, dan hal keluarga menguji emosi kita. Ramadan adalah kem latihan sabar. Apabila diprovokasi, Islam mengajar kita untuk berkata, 'Aku sedang berpuasa'. Ini bukan tanda kelemahan, tetapi bukti penguasaan emosi yang tinggi.",
         points: [
           "Marah merosakkan kewarasan akal dan meruntuhkan pahala amalan.",
           "Sabar di saat pertama ditimpa ujian adalah sabar yang sebenar.",
@@ -644,7 +668,7 @@
         doa: "اللّهُمَّ إِنِّي أَسْأَلُكَ كَلِمَةَ الْحَقِّ فِي الرِّضَا وَالْغَضَبِ\nYa Allah, aku memohon agar dapat berkata benar ketika reda mahupun marah.",
         mission: "Tahan marah; berikan senyuman jika berhadapan situasi yang menekan perasaan hari ini.",
         question: "Adakah amarah sering menguasai keputusan hidup saya?",
-        parentTip: "Kemarahan bermula dengan kegilaan dan berakhir dengan penyesalan. Bertangguhlah sebelum bereaksi."
+        parentTip: "Kemarahan bermula dengan kegilaan dan berakhir dengan penyesalan. Bertangguhlah sebelum memberikan reaksi."
       },
       {
         title: "Tadabbur Al-Quran",
@@ -690,7 +714,7 @@
       },
       {
         title: "Menguruskan Rezeki (Tidak Membazir)",
-        base: "Bazar Ramadan sering menjadi tempat tewasnya nafsu. Islam melarang perbuatan israf (berlebih-lebihan).",
+        base: "Bazar Ramadan sering menjadi tempat tewasnya nafsu. Islam melarang pembaziran.",
         story: "Sewaktu lapar, semua makanan nampak enak. Namun lumrahnya, perut kita hanya memerlukan sedikit untuk kenyang. Membazir makanan bukan sahaja merugikan kewangan, malah merupakan sifat kawan syaitan yang perlu kita jauhi.",
         points: [
           "Berbelanja mengikut keperluan, bukan mengikut kehendak nafsu.",
@@ -705,7 +729,7 @@
       {
         title: "Syukur atas Nikmat Kecil",
         base: "Manusia sering melihat ke atas sehingga lupa bersyukur dengan nikmat yang ada di sekelilingnya.",
-        story: "Kesihatan, keupayaan untuk berpuasa, bumbung rumah, dan air bersih sering dianggap biasa. Hakikatnya, nikmat ini dirindui oleh mereka yang sakit dan fakir. Syukur bukan sekadar ucapan 'Alhamdulillah', tetapi redha dalam hati dan taat dalam perbuatan.",
+        story: "Kesihatan, keupayaan untuk berpuasa, bumbung rumah, dan air bersih sering dianggap biasa. Hakikatnya, nikmat ini dirindui oleh mereka yang sakit dan fakir. Syukur bukan sekadar ucapan 'Alhamdulillah', tetapi reda dalam hati dan taat dalam perbuatan.",
         points: [
           "Syukur mengundang penambahan nikmat daripada Allah.",
           "Melihat orang yang lebih susah menyedarkan kita tentang kelimpahan rahmat-Nya.",
@@ -747,14 +771,14 @@
       {
         title: "Memelihara Pandangan",
         base: "Zaman digital menjadikan dosa mata berada di hujung jari. Puasa adalah perisai pandangan.",
-        story: "Mata adalah jendela hati. Apa yang kita lihat akan mempengaruhi lintasan fikiran dan keadaan rohani kita. Menundukkan pandangan (Ghadul Basar) bukan hanya di luar rumah, tetapi lebih kritikal ketika menatal skrin telefon pintar bersendirian.",
+        story: "Mata adalah jendela hati. Apa yang kita lihat akan mempengaruhi lintasan fikiran dan keadaan rohani kita. Menundukkan pandangan (Ghadul Basar) bukan hanya di luar rumah, tetapi lebih kritikal ketika melihat telefon pintar bersendirian.",
         points: [
           "Dosa memandang sesuatu yang haram mencabut kemanisan ibadah.",
-          "Puasa menuntut kita membersihkan algoritma minda dan sosial media.",
+          "Puasa menuntut kita membersihkan algoritma minda dan media sosial.",
           "“Katakanlah kepada orang-orang mukmin lelaki: hendaklah mereka menahan pandangannya...” (Surah An-Nur: 30)"
         ],
         doa: "اللّهُمَّ طَهِّرْ قَلْبِي وَحَصِّنْ فَرْجِي\nYa Allah, sucikanlah hatiku dan peliharalah kemaluanku.",
-        mission: "Kurangkan tatalan media sosial (scroll) yang tidak bermanfaat; gantikan dengan zikir.",
+        mission: "Kurangkan perbuatan melayari media sosial tanpa tujuan; gantikan dengan zikir.",
         question: "Adakah tontonan harian saya mendekatkan atau menjauhkan saya daripada Allah?",
         parentTip: "Mata yang menangis kerana takutkan Allah tidak akan disentuh api neraka."
       },
@@ -775,7 +799,7 @@
       {
         title: "Tanggungjawab Keluarga (Qawwam)",
         base: "Keluarga adalah amanah terbesar. Ramadan adalah bulan membentuk keluarga sakinah.",
-        story: "Bagi ketua keluarga, memastikan keperluan fizikal dan rohani keluarga terbela adalah kewajipan. Solat berjemaah di rumah, makan sahur bersama, dan tazkirah ringkas sesama ahli keluarga membentuk ekosistem kerohanian yang kukuh.",
+        story: "Bagi ketua keluarga, memastikan keperluan fizikal dan rohani keluarga terbela adalah kewajipan. Solat berjemaah di rumah, makan sahur bersama, dan tazkirah ringkas sesama ahli keluarga membentuk suasana kerohanian yang kukuh.",
         points: [
           "Memelihara ahli keluarga dari api neraka adalah kewajipan utama.",
           "Ketua keluarga perlu menjadi imam, bukan sekadar penyedia kewangan.",
@@ -783,7 +807,7 @@
         ],
         doa: "رَبَّنَا هَبْ لَنَا مِنْ أَزْوَاجِنَا وَذُرِّيَّاتِنَا قُرَّةَ أَعْيُنٍ وَاجْعَلْنَا لِلْمُتَّقِينَ إِمَامًا\nYa Tuhan kami, anugerahkanlah kepada kami pasangan dan zuriat sebagai penyejuk mata.",
         mission: "Pimpin satu solat fardu atau solat tarawih berjemaah bersama keluarga di rumah hari ini.",
-        question: "Adakah rumah saya biah (persekitaran) yang mendekatkan penghuninya kepada syurga?",
+        question: "Adakah rumah saya memiliki suasana yang mendekatkan penghuninya kepada syurga?",
         parentTip: "Kepimpinan melalui teladan adalah kaedah tarbiah terbaik."
       },
       {
@@ -810,14 +834,14 @@
           "“Sesiapa yang merendah diri kerana Allah, Allah akan mengangkat darjatnya.” (Hadis Riwayat Muslim)"
         ],
         doa: "اللّهُمَّ أَحْيِنِي مِسْكِينًا وَأَمِتْنِي مِسْكِينًا\nYa Allah, hidupkan dan matikanlah aku dalam keadaan merendah diri.",
-        mission: "Layan seseorang yang berstatus lebih rendah dari anda (seperti tukang cuci/pengawal) dengan penuh rasa hormat.",
+        mission: "Layan seseorang yang berstatus lebih rendah dari anda (seperti pekerja pembersihan/pengawal) dengan penuh rasa hormat.",
         question: "Adakah ibadah ini menundukkan hatiku, atau membesarkan egoku?",
-        parentTip: "Amalan yang disulami ujub (rasa kagum diri) menghancurkan timbangan pahala kelak."
+        parentTip: "Amalan yang disulami ujub (rasa kagum pada diri sendiri) menghancurkan timbangan pahala kelak."
       },
       {
         title: "Integriti di Tempat Kerja",
         base: "Puasa menuntut kejujuran absolut. Tiada siapa tahu kita berpuasa melainkan Allah dan diri sendiri. Inilah integriti.",
-        story: "Jika kita tidak makan curi-curi kerana sedar Allah Maha Melihat, maka logiknya kita juga tidak akan culas waktu kerja, menipu tuntutan (claim), atau mengamalkan rasuah. Puasa melatih integriti profesional.",
+        story: "Jika kita tidak makan curi-curi kerana sedar Allah Maha Melihat, maka logiknya kita juga tidak akan culas waktu kerja, membuat tuntutan kerja palsu, atau mengamalkan rasuah. Puasa melatih integriti profesional.",
         points: [
           "Bekerja dengan jujur adalah ibadah dan mencari rezeki halal.",
           "Culas waktu bekerja merosakkan keberkatan gaji.",
@@ -840,11 +864,11 @@
         doa: "اللّهُمَّ اخْتِمْ لَنَا بِحُسْنِ الْخَاتِمَةِ\nYa Allah, akhirilah hayat kami dengan pengakhiran yang baik (husnul khatimah).",
         mission: "Renung sejenak, jika hari ini hari terakhir hidup, apa hutang dan maaf yang perlu diselesaikan?",
         question: "Adakah bekalan amal saya cukup jika dipanggil menghadap Ilahi malam ini?",
-        parentTip: "Orang yang cerdik adalah orang yang paling banyak mengingati mati dan bersiap sedia untuknya."
+        parentTip: "Orang yang bijak adalah orang yang paling banyak mengingati mati dan bersiap sedia untuknya."
       },
       {
         title: "Istighfar Penghapus Dosa",
-        base: "Tiada manusia yang suci daripada dosa. Ramadan ibarat sungai mengalir yang membersihkan daki-daki maksiat.",
+        base: "Tiada manusia yang suci daripada dosa. Ramadan ibarat sungai mengalir yang membersihkan kotoran maksiat.",
         story: "Sifat sombong menghalang lidah memohon keampunan. Istighfar membawa kelegaan, membuka pintu rezeki, dan memberikan jalan keluar daripada kesempitan hidup. Basahkan lidah sentiasa dengan 'Astaghfirullah'.",
         points: [
           "Istighfar adalah kunci penyelesaian pelbagai masalah hidup.",
@@ -901,7 +925,7 @@
       {
         title: "Memelihara Kesihatan Jasmani",
         base: "Tubuh yang sihat adalah amanah, ia membolehkan kita beribadah dan mencari rezeki dengan efisien.",
-        story: "Islam membenci kemudaratan. Makan secara semberono (berlebihan lemak/gula) waktu malam merosakkan badan. Puasa saintifik terbukti mampu membaik pulih sel badan (autophagy), namun ia musnah jika pola makan buka puasa kita tidak sihat.",
+        story: "Islam membenci kemudaratan. Makan secara semberono (berlebihan lemak/gula) waktu malam merosakkan badan. Puasa secara saintifik terbukti mampu membaik pulih sel badan (autofagi), namun ia musnah jika corak pemakanan kita tidak sihat.",
         points: [
           "Mukmin yang kuat jasmani lebih dicintai Allah.",
           "Kesihatan menentukan kualiti ibadah jangka panjang.",
@@ -915,15 +939,15 @@
       {
         title: "Adab Bersosial & Fitnah Dunia",
         base: "Bulan puasa mendidik kita menapis setiap maklumat dan berita sebelum ditularkan. Jangan menjadi ejen fitnah.",
-        story: "Kecaman, 'membawang', dan menyebarkan berita palsu (fake news) membatalkan ganjaran puasa. Cukup seseorang itu digelar pendusta jika dia menyebarkan segala yang didengarinya tanpa usul periksa (tabayyun).",
+        story: "Kecaman, mengumpat, dan menyebarkan berita palsu membatalkan ganjaran puasa. Cukup seseorang itu digelar pendusta jika dia menyebarkan segala yang didengarinya tanpa usul periksa (tabayyun).",
         points: [
-          "Membawa mulut dan fitnah merosakkan masyarakat.",
+          "Menyebar kata dan fitnah merosakkan keharmonian masyarakat.",
           "Tabayyun (selidik dulu) adalah wajib di dalam Islam.",
           "“Wahai orang beriman! Jika datang fasik membawa berita, selidikilah kebenarannya...” (Surah Al-Hujurat: 6)"
         ],
         doa: "اللّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ مُنْكَرَاتِ الْأَخْلَاقِ وَالْأَعْمَالِ وَالْأَهْوَاءِ\nYa Allah, aku berlindung dengan-Mu dari akhlak, amal, dan hawa nafsu yang mungkar.",
         mission: "Jangan kongsikan sebarang berita yang anda tidak pasti kebenarannya hari ini.",
-        question: "Berapa banyak persepsi buruk yang telah saya bina di minda orang lain?",
+        question: "Berapa banyak tanggapan buruk yang telah saya bina di minda orang lain?",
         parentTip: "Mendiamkan diri daripada perdebatan kosong di media sosial adalah satu kemenangan."
       },
       {
@@ -950,79 +974,79 @@
           "“Malam Al-Qadr itu lebih baik daripada seribu bulan.” (Surah Al-Qadr: 3)"
         ],
         doa: "اللّهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنِّي\nYa Allah, sesungguhnya Engkau Maha Pemaaf, suka memaafkan, maka maafkanlah diriku.",
-        mission: "Tingkatkan intensiti ibadah (qiyam, bacaan Quran, zikir, infak) pada 10 malam terakhir ini.",
+        mission: "Tingkatkan kelaziman ibadah (qiyam, bacaan Quran, zikir, infak) pada 10 malam terakhir ini.",
         question: "Jika ini adalah Ramadan terakhir saya, sudah cukupkah usaha saya memburu rahmat-Nya?",
         parentTip: "Sembunyikan kepenatanmu siang hari, bangun tegak di malam hari."
       },
       {
         title: "Istiqamah (Ketekunan Beramal)",
         base: "Konsisten adalah cabaran paling besar. Mengapa masjid penuh awal Ramadan, tetapi lengang di hujungnya?",
-        story: "Nilai iman bukan diukur pada permulaan (sprint), tetapi pada keupayaan bertahan hingga ke garisan penamat (marathon). Allah mencintai amalan yang sedikit tetapi dikerjakan berterusan dan tanpa putus.",
+        story: "Nilai iman bukan diukur pada permulaan (lari pecut), tetapi pada keupayaan bertahan hingga ke garisan penamat (larian maraton). Allah mencintai amalan yang sedikit tetapi dikerjakan berterusan dan tanpa putus.",
         points: [
-          "Amalan yang berterusan akan melahirkan watak yang baik.",
+          "Amalan yang berterusan akan melahirkan perwatakan yang baik.",
           "Istiqamah mengelakkan kita menjadi 'hamba Ramadan' (hanya beribadah dalam bulan puasa).",
           "“Dan beribadahlah kepada Tuhanmu sehingga datang kepadamu kematian.” (Surah Al-Hijr: 99)"
         ],
         doa: "يَا مُقَلِّبَ الْقُلُوبِ ثَبِّتْ قَلْبِي عَلَى دِينِكَ\nWahai Tuhan yang membolak-balikkan hati, tetapkanlah hatiku di atas agama-Mu.",
-        mission: "Pilih satu amalan ringkas (contoh: sedekah harian / dhuha / selawat) dan tekadkan untuk terus buat.",
-        question: "Adakah graf ibadah saya menaik, atau semakin menurun di fasa akhir ini?",
-        parentTip: "Biarlah sedikit, asalkan berterusan. Momentum lebih penting daripada keghairahan mendadak."
+        mission: "Pilih satu amalan ringkas (contoh: sedekah harian / solat Dhuha / selawat) dan tekadkan untuk terus laksanakannya.",
+        question: "Adakah momentum ibadah saya menaik, atau semakin menurun di fasa akhir ini?",
+        parentTip: "Biarlah sedikit, asalkan berterusan. Istiqamah lebih penting daripada keghairahan bermusim."
       },
       {
         title: "Menjaga Hak Jiran Tetangga",
         base: "Islam meletakkan kedudukan jiran sangat tinggi. Mereka orang pertama yang datang membantu di saat kecemasan.",
-        story: "Adab berjiran makin terhakis di bandar. Kita berpuasa, tetapi jiran terganggu dengan bunyi bising atau kenderaan menghalang laluan. Keimanan yang sempurna terkait rapat dengan ketenangan jiran terhadap kita.",
+        story: "Adab berjiran makin terhakis di bandar. Kita berpuasa, tetapi jiran terganggu dengan bunyi bising atau kenderaan menghalang laluan. Keimanan yang sempurna berkait rapat dengan ketenangan jiran terhadap perbuatan kita.",
         points: [
           "Memberi makan dan berbuat baik kepada jiran adalah sunnah.",
-          "Menyakiti jiran boleh membawa akibat di akhirat.",
+          "Menyakiti jiran boleh membawa akibat buruk di akhirat.",
           "“Sesiapa yang beriman kepada Allah dan hari Akhirat, maka janganlah dia menyakiti jirannya.” (Hadis Riwayat Bukhari)"
         ],
         doa: "اللّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ جَارِ السُّوءِ\nYa Allah, aku berlindung dengan-Mu daripada jiran yang buruk.",
-        mission: "Tersenyum dan bertegur sapa dengan jiran, atau kongsi juadah berbuka walau sedikit.",
-        question: "Pernahkah kelakuan atau lisan saya menyakiti hati jiran tetangga?",
+        mission: "Tersenyum dan bertegur sapa dengan jiran, atau berkongsi juadah berbuka walau sedikit.",
+        question: "Pernahkah kelakuan atau ucapan saya menyakiti hati jiran tetangga?",
         parentTip: "Kebaikan yang menembusi tembok rumah adalah dakwah yang paling berkesan."
       },
       {
         title: "Meninggalkan Perkara Sia-sia (Lagha)",
-        base: "Kualiti puasa berkadar terus dengan kemampuan kita menghindari perkara kosong (lagha) yang merosakkan produktiviti.",
-        story: "Hiburan melampau, melepak tanpa arah tujuan, dan perbualan gosip kosong. Islam menuntut mukmin menghargai setiap inci hayat dengan pengisian bermakna, apatah lagi di bulan gandaan pahala.",
+        base: "Kualiti puasa bergantung juga kepada kemampuan kita menghindari perkara kosong yang merosakkan produktiviti.",
+        story: "Hiburan melampau, melepak tanpa arah tujuan, dan perbualan kosong. Islam menuntut mukmin menghargai setiap inci hayat dengan pengisian bermakna, apatah lagi di bulan gandaan pahala.",
         points: [
           "Meninggalkan perkara sia-sia adalah tanda kesempurnaan iman seseorang.",
-          "Fokus pada matlamat kerohanian dan matlamat hidup.",
+          "Fokus pada matlamat kerohanian dan matlamat hidup yang jelas.",
           "“Di antara kebaikan Islam seseorang ialah meninggalkan apa yang tidak bermanfaat baginya.” (Hadis Riwayat Tirmizi)"
         ],
         doa: "اللّهُمَّ أَلْهِمْنِي رُشْدِي وَأَعِذْنِي مِنْ شَرِّ نَفْسِي\nYa Allah, ilhamkanlah kepadaku kebenaran dan lindungilah aku dari keburukan jiwaku.",
-        mission: "Kenal pasti satu 'distraction' harian anda (cth: video pendek) dan elakkan buat hari ini.",
-        question: "Berapa jam masa produktif saya hilang ditelan perkara lagha setiap minggu?",
-        parentTip: "Fokus adalah mata wang paling bernilai abad ini. Peliharalah fokus minda anda."
+        mission: "Kenal pasti satu gangguan tumpuan harian anda (contoh: menonton video pendek) dan elakkan dari berbuat demikian hari ini.",
+        question: "Berapa jam masa produktif saya hilang ditelan perkara sia-sia setiap minggu?",
+        parentTip: "Fokus adalah nilai yang sangat mahal pada zaman ini. Peliharalah fokus minda anda."
       },
       {
         title: "Husnul Khatimah Ramadan",
         base: "Nilai setiap amal ditentukan pada pengakhirannya. Bagaimana kita melabuhkan tirai Ramadan?",
-        story: "Di penghujung Ramadan, tingkatkan taubat. Usah sibuk memikirkan persiapan perayaan raya semata-mata sehingga solat tarawih ditinggalkan dan witir diabaikan. Tangisi pemergian Ramadan yang pasti tidak akan kembali tahun ini.",
+        story: "Di penghujung Ramadan, tingkatkan taubat. Usah terlalu sibuk memikirkan persiapan perayaan sehingga solat tarawih ditinggalkan dan witir diabaikan. Tangisi pemergian Ramadan yang pasti tidak akan kembali tahun ini.",
         points: [
-          "Tanda puasa diterima adalah wujudnya perubahan diri ke arah lebih baik.",
+          "Tanda puasa diterima adalah wujudnya perubahan diri ke arah yang lebih baik.",
           "Menutup amal dengan istighfar kerana amalan manusia sentiasa ada cacat celanya.",
           "“Sesungguhnya amalan itu dinilai pada pengakhirannya.” (Hadis Riwayat Bukhari)"
         ],
         doa: "اللّهُمَّ اجْعَلْ خَيْرَ عُمْرِي آخِرَهُ وَخَيْرَ عَمَلِي خَوَاتِمَهُ\nYa Allah, jadikanlah sebaik-baik umurku pada penghujungnya, dan sebaik-baik amalku pada penutupnya.",
-        mission: "Lakukan muhasabah mendalam; catat perubahan positif yang ingin dikekalkan selepas Ramadan.",
+        mission: "Lakukan muhasabah yang mendalam; catat perubahan positif yang ingin dikekalkan selepas Ramadan.",
         question: "Adakah diri saya hari ini lebih baik berbanding hari pertama Ramadan lalu?",
-        parentTip: "Perpisahan yang paling mengundang sedih adalah perpisahan dengan bulan rahmat, kerana tiada jaminan umur kita bertemu lagi."
+        parentTip: "Perpisahan yang paling mengundang pilu adalah perpisahan dengan bulan rahmat, kerana tiada jaminan umur kita akan bertemu lagi."
       },
       {
         title: "Kemenangan Syawal & Fitrah",
-        base: "Hari Raya Aidilfitri adalah perayaan mensyukuri kemenangan menundukkan hawa nafsu, bukan perayaan membalas dendam selera makan.",
-        story: "Ramadan selesai, tetapi Tuhan Ramadan adalah Tuhan yang sama di bulan Syawal. Ujian sebenar bermula esok. Mampukah kita kekalkan status taqwa? Kemenangan hakiki adalah kekalnya ketaatan walaupun selepas Ramadan berlalu.",
+        base: "Hari Raya Aidilfitri adalah perayaan mensyukuri kemenangan menundukkan hawa nafsu, bukan perayaan membalas dendam terhadap selera makan.",
+        story: "Ramadan selesai, tetapi Tuhan Ramadan adalah Tuhan yang sama di bulan Syawal. Ujian sebenar bermula esok. Mampukah kita mengekalkan status taqwa? Kemenangan hakiki adalah kekalnya ketaatan walaupun selepas Ramadan berlalu.",
         points: [
           "Syawal adalah bulan kemenangan memelihara fitrah diri.",
           "Berhati-hati dengan dosa ikhtilat, membazir, dan mengumpat pada hari raya.",
           "“Barang siapa berpuasa Ramadan kemudian mengikutinya dengan enam hari di bulan Syawal, seolah-olah dia berpuasa setahun.” (Hadis Riwayat Muslim)"
         ],
         doa: "تَقَبَّلَ اللَّهُ مِنَّا وَمِنْكُمْ\nSemoga Allah menerima amalan (puasa dan ibadah) daripada kami dan daripada kamu.",
-        mission: "Niatkan siap-siap untuk menunaikan puasa sunat enam Syawal.",
-        question: "Apakah 'habit' buruk pra-Ramadan yang telah berjaya saya lenyapkan sepenuhnya?",
-        parentTip: "Pakailah pakaian taqwa, kerana ia lebih indah daripada baju raya yang baharu."
+        mission: "Niatkan sejak awal untuk menunaikan ibadah puasa sunat enam Syawal.",
+        question: "Apakah tabiat buruk pra-Ramadan yang telah berjaya saya tinggalkan sepenuhnya?",
+        parentTip: "Pakailah pakaian taqwa, kerana ia jauh lebih indah daripada baju raya yang baharu."
       }
     ];
 
@@ -1110,7 +1134,12 @@
 
       overlay.classList.add("open");
       lockBodyScroll(true);
-      window.location.hash = `hari-${day}`;
+      
+      try {
+        window.location.hash = `hari-${day}`;
+      } catch (e) {
+        // Abaikan ralat dalam persekitaran iframe/blob
+      }
 
       const body = overlay.querySelector(".modalBody");
       if(body) body.scrollTop = 0;
@@ -1120,7 +1149,11 @@
     function closeModal(){
       overlay.classList.remove("open");
       lockBodyScroll(false);
-      history.pushState(null, null, ' '); // remove hash cleanly
+      try {
+        history.pushState(null, null, ' '); // buang hash dengan bersih
+      } catch (e) {
+        // Abaikan ralat dalam persekitaran iframe/blob
+      }
     }
 
     function updateDoneButtonState() {
